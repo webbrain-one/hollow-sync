@@ -1,3 +1,5 @@
+
+
 # Hollow Sync
 
 An application for **Hollow Knight** and **Hollow Knight: Silksong** that lets you transfer your progress between PC and Nintendo Switch.
@@ -49,8 +51,8 @@ npm run tauri build
 - Select your save slot from the detected characters
 
 **Step 2: Sync Saves**
-- Click "Sync to Switch" to prepare your PC save for Switch
-- Click "Sync to PC" to prepare your Switch save for PC
+- Click "PC → Switch" to prepare your PC save for Switch
+- Click "Switch → PC" to prepare your Switch save for PC
 - The app shows save timestamps to help avoid conflicts
 
 **Step 3: Transfer to Switch**
